@@ -20,6 +20,7 @@
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
+      <li><a href="fleet.html">Fleet</a></li>
       <li><a href="experiments.html">Experiments</a></li>
       <li><a href="game.html">Game</a></li>
       <li><a href="about.html">About</a></li>
@@ -47,9 +48,8 @@
           <h2 class="section-title">SaveWisdom</h2>
           <div style="display:flex;gap:var(--space-2);flex-wrap:wrap;margin-top:var(--space-2);">
             <span class="agent-badge agent-claude">Claude</span>
-            <span class="agent-badge agent-hermes">Hermes</span>
+            <span class="agent-badge agent-grok">Grok</span>
             <span class="tag tag-gray">Python</span>
-            <span class="tag tag-gray">Telegram</span>
             <span class="tag tag-green">production</span>
           </div>
         </div>
@@ -58,14 +58,13 @@
       <div class="highlight-row">
         <div>
           <p>
-            SaveWisdom is a daily reflection coach that runs entirely through Telegram.
-            Every morning it sends one prompt — a question, an observation, a challenge —
+            SaveWisdom is a daily reflection practice. It started on Telegram and now runs through Grok Bot, which sends one prompt every day — a question, an observation, a challenge —
             designed to surface something worth thinking about.
           </p>
           <p>
             The prompts are grounded in stoic philosophy and modern behavior change
-            research. Claude generates them. Hermes, my Telegram gateway agent, delivered
-            them until it was retired in September 2026; the daily job kept running.
+            research. Claude generated the original prompts. Hermes, my Telegram gateway agent, delivered
+            them until it was retired in September 2026; Grok Bot has run the daily question since, and a script saves each answer word for word.
             I respond when I want to, ignore them when I don't, and the system
             doesn't nag.
           </p>
@@ -78,7 +77,7 @@
             <div class="callout">
               <div class="callout-label">What actually works</div>
               <p style="margin-bottom:0;font-size:0.875rem;">
-                Frictionless delivery (Telegram, no app). One prompt, not five.
+                Frictionless delivery (a chat message, no app). One prompt, not five.
                 No response required. The habit loops around receiving, not producing.
               </p>
             </div>
@@ -89,15 +88,15 @@
             <h4 style="margin-bottom:var(--space-4);color:var(--text-secondary);font-size:0.8rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:0.08em;">Stack</h4>
             <div class="detail-grid">
               <span class="detail-label">delivery</span>
-              <span class="detail-value">Telegram Bot API</span>
+              <span class="detail-value">Grok Bot (Telegram until Sep 2026)</span>
               <span class="detail-label">generation</span>
-              <span class="detail-value">Claude (Anthropic SDK)</span>
+              <span class="detail-value">Claude (original prompts)</span>
               <span class="detail-label">scheduling</span>
-              <span class="detail-value">daily cron (Hermes until Sep 2026)</span>
+              <span class="detail-value">Grok Bot routine (Hermes cron until Sep 2026)</span>
               <span class="detail-label">runtime</span>
-              <span class="detail-value">Python, WSL</span>
+              <span class="detail-value">Python saver script</span>
               <span class="detail-label">archive</span>
-              <span class="detail-value">173 answers archived (2026-09-16)</span>
+              <span class="detail-value">451 answers saved (as of 2026-12-06)</span>
               <span class="detail-label">status</span>
               <span class="detail-value"><span class="status-dot active" style="margin-right:4px;"></span>running daily</span>
             </div>
@@ -117,9 +116,8 @@
           <div style="display:flex;gap:var(--space-2);flex-wrap:wrap;margin-top:var(--space-2);">
             <span class="agent-badge agent-claude">Claude</span>
             <span class="agent-badge agent-codex">Codex</span>
-            <span class="agent-badge agent-hermes">Hermes</span>
+            <span class="agent-badge agent-grok">Grok</span>
             <span class="tag tag-gray">Python</span>
-            <span class="tag tag-gray">Telegram</span>
             <span class="tag tag-green">production</span>
           </div>
         </div>
@@ -128,26 +126,25 @@
       <div class="highlight-row">
         <div>
           <p>
-            fitness-tracker is a Telegram-first logging system for meals, workouts,
-            body weight, macro targets, and daily accountability. The core scripts
-            are deployed and logging is live.
+            fitness-tracker is a habit-logging system with a daily plan-vs-actual feedback
+            loop. It started as a Telegram bot and now runs through Grok Bot check-ins.
+            Logging is live.
           </p>
           <p>
-            The point is low-friction capture: "log chicken 150g rice 200g", "bjj",
-            "crossfit 14:32 rx", or "weight 261.5" over Telegram. The bot handled
-            command routing, a noon tickle if nothing has been logged, and an 8pm
-            nightly report comparing plan, actuals, and tomorrow. Hermes ran that
-            front end until September 2026; logging continues daily.
+            The point is low-friction capture: one short message logs the thing. The bot
+            handled command routing, a midday nudge if nothing has been logged, and an
+            evening report comparing plan, actuals, and tomorrow. Hermes ran that front end
+            until September 2026; logging continues daily.
           </p>
           <p>
-            The live plan is 2,900 calories with high protein. The August 10 and
-            September 7 InBody checkpoints are in the tracker. Next scan is October 11.
+            What I log and my targets stay private on purpose; this page covers the
+            system, not the numbers.
           </p>
           <div style="margin-top:var(--space-4);">
             <div class="callout">
               <div class="callout-label">What actually matters</div>
               <p style="margin-bottom:0;font-size:0.875rem;">
-                The tracker lives where the behavior happens: Telegram. No separate app,
+                The tracker lives where the behavior happens: in chat. No separate app,
                 no dashboard ceremony, just quick capture and a daily feedback loop.
               </p>
             </div>
@@ -158,15 +155,11 @@
             <h4 style="margin-bottom:var(--space-4);color:var(--text-secondary);font-size:0.8rem;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:0.08em;">Runtime</h4>
             <div class="detail-grid">
               <span class="detail-label">logging</span>
-              <span class="detail-value">food, workouts, weight</span>
+              <span class="detail-value">daily habits</span>
               <span class="detail-label">delivery</span>
-              <span class="detail-value">Telegram</span>
+              <span class="detail-value">Grok Bot (Telegram until Sep 2026)</span>
               <span class="detail-label">automation</span>
-              <span class="detail-value">noon tickle + 8pm report (Hermes era)</span>
-              <span class="detail-label">targets</span>
-              <span class="detail-value">2,900 cal · P220/C250/F113</span>
-              <span class="detail-label">InBody</span>
-              <span class="detail-value">checkpoints 2026-08-10, 2026-09-07</span>
+              <span class="detail-value">midday nudge + evening report</span>
               <span class="detail-label">status</span>
               <span class="detail-value"><span class="status-dot active" style="margin-right:4px;"></span>logging daily</span>
             </div>
@@ -471,7 +464,7 @@
 
 <footer>
   <div class="footer-inner">
-    <span class="footer-text">griffithee · built with Claude Code</span>
+    <span class="footer-text">griffithee · built with Claude Code, Codex, and Grok</span>
     <div class="footer-links">
       <a href="https://github.com/griffithee" target="_blank" rel="noopener">GitHub</a>
       <a href="about.html">About</a>

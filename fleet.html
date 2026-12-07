@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'">
+  <title>griffithee — The Grok Bot fleet</title>
+  <meta name="description" content="Twelve Grok Bot assistants running a one-person life-ops system, with approval cards and verify-before-assert rules.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">griffith<span>ee</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="fleet.html">Fleet</a></li>
+      <li><a href="experiments.html">Experiments</a></li>
+      <li><a href="game.html">Game</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">grok bot · life ops · guardrails</div>
+      <h1 class="hero-title">Twelve bots,<br>one person, <em>approval on every send</em>.</h1>
+      <p class="hero-desc">
+        Twelve Grok Bot assistants, each with one job, run the boring parts of my week:
+        check-ins, research, planning, audits, and an overnight watch. I talk to one
+        front-door bot, and it routes the rest. It has been in daily use for months.
+      </p>
+      <div class="hero-cta">
+        <a href="#rules" class="btn btn-primary">The rules</a>
+        <a href="#bots" class="btn btn-secondary">Meet the bots</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-value">12</div><div class="stat-label">Grok Bot assistants</div></div>
+        <div class="stat-card"><div class="stat-value">24</div><div class="stat-label">routines on the chief of staff</div></div>
+        <div class="stat-card"><div class="stat-value">1,065</div><div class="stat-label">coordination-repo commits since May 2026</div></div>
+        <div class="stat-card"><div class="stat-value">451</div><div class="stat-label">daily reflection answers, goal 1,000</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="bots">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">The fleet</div>
+        <h2 class="section-title">One job per bot</h2>
+        <p class="section-desc">Aegis is the front door. The others take routed work or run on their own schedule.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Aegis</div></div><span class="tag tag-purple">Chief of Staff</span></div>
+          <p class="card-desc">Front door. Daily habit check-ins, notes-vault upkeep, household and privacy tasks; routes everything else.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Training Bot</div></div><span class="tag tag-purple">Training</span></div>
+          <p class="card-desc">Checks whether the planned session happened and rewrites the next one so the week still works.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Meal Plan Bot</div></div><span class="tag tag-purple">Meals</span></div>
+          <p class="card-desc">Builds a weekday meal plan and grocery list from what's already in the kitchen.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Shopper</div></div><span class="tag tag-purple">Shopping</span></div>
+          <p class="card-desc">Finds real listings and compares landed cost: item plus shipping, tax, and fees.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Research Desk</div></div><span class="tag tag-purple">Research</span></div>
+          <p class="card-desc">Sourced research briefs: dated, cited, no invented claims.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Finance Optimizer</div></div><span class="tag tag-purple">Finance</span></div>
+          <p class="card-desc">Monthly rewards and recurring-charge review.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Morning Brief</div></div><span class="tag tag-purple">Brief</span></div>
+          <p class="card-desc">One short brief to start the day.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Alfred</div></div><span class="tag tag-purple">Fleet audit</span></div>
+          <p class="card-desc">Audits the fleet itself: overlaps, idle bots, routines nobody owns.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">Reaper</div></div><span class="tag tag-purple">Pruning</span></div>
+          <p class="card-desc">Finds recurring work and subscriptions that no longer pay off.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">AIUsageBot</div></div><span class="tag tag-purple">Usage</span></div>
+          <p class="card-desc">Paces AI subscription usage so I don't hit limits.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">QA Engineer</div></div><span class="tag tag-purple">QA</span></div>
+          <p class="card-desc">Clicks through my GitHub deploys like a user would.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+        <article class="card">
+          <div class="card-header"><div><div class="card-title">App Replicator</div></div><span class="tag tag-purple">Scoping</span></div>
+          <p class="card-desc">Scopes "can we build our own version of this app?" before anyone writes code.</p>
+          <div class="card-meta"><span class="agent-badge agent-grok">Grok Bot</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Schedule</div>
+        <h2 class="section-title">What runs without me asking</h2>
+        <p class="section-desc">A sample of the chief of staff's 24 routines.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item done"><div class="timeline-date">Daytime</div><div class="timeline-title">Habit check-ins</div><div class="timeline-desc">One short question, logged to a plain-text vault.</div></div>
+        <div class="timeline-item done"><div class="timeline-date">Daily</div><div class="timeline-title">Reflection question</div><div class="timeline-desc">Builds a question bank toward 1,000 answers. Saved word for word by a script, never paraphrased.</div></div>
+        <div class="timeline-item done"><div class="timeline-date">Evening</div><div class="timeline-title">Plan-vs-actual report</div><div class="timeline-desc">Facts only. Yesterday's phone numbers get corrected against the full health-app export.</div></div>
+        <div class="timeline-item done"><div class="timeline-date">Nightly</div><div class="timeline-title">Vault git sync</div><div class="timeline-desc">The notes vault is the system of record: 383 commits since June 2026.</div></div>
+        <div class="timeline-item done"><div class="timeline-date">Overnight</div><div class="timeline-title">Inbox and leak watch</div><div class="timeline-desc">Speaks up only when something is real.</div></div>
+        <div class="timeline-item active"><div class="timeline-date">Monthly</div><div class="timeline-title">Fleet audit</div><div class="timeline-desc">Cut what doesn't pay off.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rules">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Guardrails</div>
+        <h2 class="section-title">The rules that make it trustworthy</h2>
+        <p class="section-desc">The bot count isn't the interesting part. These rules are.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card"><div class="card-header"><div><div class="card-title">1. Approval per item</div></div></div><p class="card-desc">A send, post, payment, or delete each needs my explicit yes on that specific item. "Looks good" is not approval. A cleanup of nine folders means nine approval cards.</p></article>
+        <article class="card"><div class="card-header"><div><div class="card-title">2. Verify before you say it</div></div></div><p class="card-desc">Every number in a report carries its source. If it can't be checked, it's labeled UNVERIFIED.</p></article>
+        <article class="card"><div class="card-header"><div><div class="card-title">3. No stale data</div></div></div><p class="card-desc">A scheduled report never passes off yesterday's data as today's. If a source is down, the report says so.</p></article>
+        <article class="card"><div class="card-header"><div><div class="card-title">4. Agents don't approve for me</div></div></div><p class="card-desc">One bot's say-so is never my approval.</p></article>
+        <article class="card"><div class="card-header"><div><div class="card-title">5. Enough</div></div></div><p class="card-desc">The fleet exists to give me time back. A monthly audit cuts what doesn't pay off, and nothing is designed to hold my attention.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Stack</div>
+        <h2 class="section-title">How it's built</h2>
+        <p class="section-desc">
+          Grok Bot runs the fleet, the routines, and the approval cards. Grok Build, Claude Code,
+          and Codex share one private coordination repo for plans, handoffs, and decisions.
+          A plain-markdown vault holds the record.
+        </p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item active"><div class="timeline-date">Dec 13, 2026</div><div class="timeline-title">grok-life-ops</div><div class="timeline-desc">Public routine templates and guardrail rules anyone can copy.</div></div>
+        <div class="timeline-item"><div class="timeline-date">Dec 23, 2026</div><div class="timeline-title">receipts</div><div class="timeline-desc">A Grok API CLI that checks every number in a report against its sources.</div></div>
+        <div class="timeline-item"><div class="timeline-date">Jan 5, 2027</div><div class="timeline-title">Form-to-sheet demo</div><div class="timeline-desc">Grok vision extraction with human review gates, using synthetic data.</div></div>
+      </div>
+      <p class="section-desc">Figures checked Dec 6, 2026: commit counts from git; reflection count from the save log; bot and routine counts from the Grok Bot app.</p>
+    </div>
+  </section>
+  <!-- OPTIONAL, NOT LIVE (inbound sessions line). To enable: delete this comment wrapper and put a real booking URL in the href.
+  <section class="section" id="sessions">
+    <div class="container">
+      <p class="section-desc">I take a few AI-assistant setup sessions a month. <a href=BOOKING-URL>Book</a>.</p>
+    </div>
+  </section>
+  -->
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-text">griffithee · fleet runs on Grok Bot</span>
+    <div class="footer-links">
+      <a href="https://github.com/griffithee" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/griffithe" target="_blank" rel="noopener">X</a>
+      <a href="about.html">About</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+</body>
+</html>

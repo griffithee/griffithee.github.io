@@ -8,7 +8,7 @@
       "status": "production",
       "tags": ["production", "active"],
       "agents": ["Claude", "Hermes"],
-      "desc": "Daily reflection coach via Telegram. One stoic prompt per day. 173 answers archived as of 2026-09-16. Kept running every morning after Hermes was retired.",
+      "desc": "Daily reflection practice. One stoic prompt per day, asked by Grok Bot since Hermes was retired and saved word for word by a script. 451 answers saved as of 2026-12-06.",
       "link": "projects.html#savewisdom"
     },
     {
@@ -18,7 +18,7 @@
       "status": "production",
       "tags": ["production", "active", "fitness"],
       "agents": ["Claude", "Codex", "Hermes"],
-      "desc": "Telegram-first fitness logging for meals, workouts, body weight, and macros. Live 2,900-calorie plan. InBody checkpoints on 2026-08-10 and 2026-09-07. Still logging daily.",
+      "desc": "Habit tracking with a daily plan-vs-actual feedback loop, now run through Grok Bot check-ins. Still logging daily; the numbers stay private.",
       "link": "projects.html#fitness-tracker"
     },
     {

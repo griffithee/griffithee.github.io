@@ -22,7 +22,7 @@ import subprocess
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-PAGES = ["index.html", "projects.html", "experiments.html", "about.html", "game.html", "galaga.html"]
+PAGES = ["index.html", "fleet.html", "projects.html", "experiments.html", "about.html", "game.html", "galaga.html"]
 PRIVATE_LINKS = ["github.com/griffithee/agent-brain"]
 
 errors = []

@@ -20,6 +20,7 @@
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
+      <li><a href="fleet.html">Fleet</a></li>
       <li><a href="experiments.html">Experiments</a></li>
       <li><a href="game.html">Game</a></li>
       <li><a href="about.html">About</a></li>
@@ -37,13 +38,14 @@
         Using AI agents<br>for <em>real</em> personal projects.
       </h1>
       <p class="hero-desc">
-        Not demos. Not toy examples. I'm using Claude Code, Codex, and Grok
-        to build things I actually use — a daily reflection coach, a published book, a fitness
-        tracker, automation pipelines, and the coordination layer that ties them all together.
+        Not demos. Not toy examples. I'm using Grok Bot, Grok Build, Claude Code, and Codex
+        to build things I actually use — a 12-bot Grok Bot fleet that runs the boring parts of my week,
+        a daily reflection practice, a published book, and the coordination layer that ties them all together.
       </p>
       <div class="hero-cta">
-        <a href="projects.html" class="btn btn-primary">See the work</a>
-        <a href="experiments.html" class="btn btn-secondary">How the agents coordinate</a>
+        <a href="fleet.html" class="btn btn-primary">Meet the Grok Bot fleet</a>
+        <a href="projects.html" class="btn btn-secondary">See the work</a>
+        <a href="experiments.html" class="btn btn-ghost">How the agents coordinate</a>
       </div>
     </div>
   </section>
@@ -65,20 +67,38 @@
         <article class="card">
           <div class="card-header">
             <div>
+              <div class="card-title"><a href="fleet.html">Grok Bot fleet</a></div>
+            </div>
+            <span class="tag tag-green">production</span>
+          </div>
+          <p class="card-desc">
+            Twelve Grok Bot assistants, one job each, running the boring parts of my week:
+            check-ins, research, planning, audits, and an overnight watch. Every send or
+            delete needs my explicit approval, and every number in a report carries its source.
+          </p>
+          <div class="card-meta">
+            <span class="agent-badge agent-grok">Grok</span>
+            <span class="tag tag-gray">Grok Bot</span>
+            <span class="tag tag-gray">Grok Build</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <div>
               <div class="card-title"><a href="projects.html#savewisdom">SaveWisdom</a></div>
             </div>
             <span class="tag tag-green">production</span>
           </div>
           <p class="card-desc">
-            Daily reflection coach delivered via Telegram. One prompt a day, rooted in
-            stoic philosophy and behavior change. Running live — I use it every morning.
-            173 answers archived as of September 2026.
+            Daily reflection practice. One prompt a day, rooted in stoic philosophy and
+            behavior change, now asked by Grok Bot and saved word for word by a script.
+            451 answers saved as of December 6, 2026.
           </p>
           <div class="card-meta">
             <span class="agent-badge agent-claude">Claude</span>
-            <span class="agent-badge agent-hermes">Hermes</span>
+            <span class="agent-badge agent-grok">Grok</span>
             <span class="tag tag-gray">Python</span>
-            <span class="tag tag-gray">Telegram</span>
           </div>
         </article>
 
@@ -111,16 +131,14 @@
             <span class="tag tag-green">production</span>
           </div>
           <p class="card-desc">
-            Telegram-first food, workout, weight, and macro tracking with a daily
-            plan-vs-actual feedback loop. Logging daily since July 2026, with August and
-            September InBody checkpoints in the tracker and a 2,900-calorie cut plan.
+            Habit tracking with a daily plan-vs-actual feedback loop, now run through
+            Grok Bot check-ins. Logging daily since July 2026.
           </p>
           <div class="card-meta">
             <span class="agent-badge agent-claude">Claude</span>
             <span class="agent-badge agent-codex">Codex</span>
-            <span class="agent-badge agent-hermes">Hermes</span>
+            <span class="agent-badge agent-grok">Grok</span>
             <span class="tag tag-gray">Python</span>
-            <span class="tag tag-gray">Telegram</span>
           </div>
         </article>
 
@@ -132,7 +150,7 @@
             <span class="tag tag-blue">active</span>
           </div>
           <p class="card-desc">
-            The coordination layer that connects Grok, Claude Code, and Codex (and
+            The coordination layer that connects Grok Build, Claude Code, and Codex (and
             Hermes, until it was retired in September 2026). Handoffs, chain tracking,
             watcher automation — the infrastructure behind everything else. This site was built by it.
           </p>
@@ -226,7 +244,8 @@
             <div class="callout-label">Live system</div>
             <p style="margin-bottom: var(--space-3);">
               Grok sets direction. Claude Code implements. Codex handles bounded sub-tasks.
-              Hermes ran the Telegram gateway and the cron layer until September 2026.
+              Hermes ran the Telegram gateway and the cron layer until September 2026;
+              Grok Bot has run the scheduled routines since.
               This site itself was built via that loop.
             </p>
             <p style="margin-bottom: 0;">
@@ -273,7 +292,7 @@
             <div class="timeline-item done">
               <div class="timeline-date">Sep 2026</div>
               <div class="timeline-title">Hermes retired, stack simplified</div>
-              <div class="timeline-desc">The Telegram gateway and its crons came down. Claude Code, Codex, Grok, Cursor, and local Ollama models remain.</div>
+              <div class="timeline-desc">The Telegram gateway and its crons came down. Grok Bot took over the scheduled routines; Claude Code, Codex, Grok Build, Cursor, and local Ollama models remain.</div>
             </div>
             <div class="timeline-item active">
               <div class="timeline-date">Sep 16, 2026 — now</div>
@@ -290,7 +309,7 @@
 
 <footer>
   <div class="footer-inner">
-    <span class="footer-text">griffithee · built with Claude Code</span>
+    <span class="footer-text">griffithee · built with Claude Code, Codex, and Grok</span>
     <div class="footer-links">
       <a href="https://github.com/griffithee" target="_blank" rel="noopener">GitHub</a>
       <a href="about.html">About</a>
